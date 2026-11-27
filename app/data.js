@@ -4,6 +4,12 @@
 // link below was verified by the build session's research before this file
 // was written. The verdict on each deal is the honest read — a lowest-ever
 // price, a great price, or a fair deal — with the evidence next to it.
+//
+// Price re-check, 28 Nov 2026 ~00:30 WIB: all 36 prices were re-read live.
+// 35 were unchanged. The LEGO Mini Orchid was-price was corrected ($72 was
+// Amazon's inflated list price, not the real $29.99 LEGO list price), and
+// two fresh deals were added (AirPods Pro 3, Final Fantasy VII Remake
+// Intergrade). See build-state.json for the full re-check record.
 
 export const meta = { checkedLabel: '28 Nov 2026' };
 
@@ -105,6 +111,20 @@ export const deals = [
     source: 'MacRumors, best Black Friday accessory deals',
     verdict: 'Great price',
     verdictNote: 'Over half off; one of the steepest headphone cuts this Black Friday.',
+  },
+  {
+    id: 'airpods-pro-3',
+    title: 'Apple AirPods Pro 3',
+    store: 'Amazon',
+    category: 'TV & audio',
+    price: 149,
+    was: 249,
+    url: 'https://www.amazon.com/s?k=AirPods+Pro+3',
+    checked: '2026-11-27T17:30:00Z',
+    checkedLabel: '28 Nov 2026, 00:30 WIB',
+    source: 'Engadget, Black Friday deals on reviewed gadgets',
+    verdict: 'Great price',
+    verdictNote: "$100 off Apple's latest earbuds; the best price Engadget and MacRumors have tracked this Black Friday.",
   },
   {
     id: 'sonos-arc-ultra',
@@ -273,6 +293,20 @@ export const deals = [
     source: '2ndShift, Black Friday gaming deals 2026',
     verdict: 'Lowest ever',
     verdictNote: 'All-time low per 2ndShift and 9to5Toys; half price.',
+  },
+  {
+    id: 'ff7-remake-intergrade-ps5',
+    title: 'Final Fantasy VII Remake Intergrade (PS5)',
+    store: 'Amazon',
+    category: 'Gaming',
+    price: 14.99,
+    was: 39.99,
+    url: 'https://www.amazon.com/s?k=Final+Fantasy+VII+Remake+Intergrade+PS5',
+    checked: '2026-11-27T17:30:00Z',
+    checkedLabel: '28 Nov 2026, 00:30 WIB',
+    source: '2ndShift, Black Friday gaming deals 2026',
+    verdict: 'Great price',
+    verdictNote: "63% off in 2ndShift's Black Friday-morning best-deals table.",
   },
   {
     id: 'pixel-11-pro',
@@ -461,14 +495,14 @@ export const deals = [
     title: 'LEGO Botanicals Mini Orchid Set (10343)',
     store: 'Amazon',
     category: 'Toys & games',
-    price: 26,
-    was: 72,
+    price: 23.99,
+    was: 29.99,
     url: 'https://www.amazon.com/s?k=LEGO+Botanicals+Mini+Orchid+10343',
-    checked: '2026-11-27T17:10:00Z',
-    checkedLabel: '28 Nov 2026, 00:10 WIB',
-    source: '9to5Toys, Amazon Black Friday LEGO deals',
-    verdict: 'Great price',
-    verdictNote: '64% off — the deepest LEGO cut we found; LEGO rarely goes beyond 30–40% off.',
+    checked: '2026-11-27T17:30:00Z',
+    checkedLabel: '28 Nov 2026, 00:30 WIB',
+    source: 'JaysBrickBlog + BrickEconomy, Amazon Black Friday LEGO prices; LEGO list price at lego.com',
+    verdict: 'Fair deal',
+    verdictNote: '20% off the $29.99 LEGO list price. Amazon shows an inflated $72 reg. price — the real discount is 20%, not 64%.',
   },
   {
     id: 'monopoly-original',
