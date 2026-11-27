@@ -5,7 +5,7 @@
 // was written. The verdict on each deal is the honest read — a lowest-ever
 // price, a great price, or a fair deal — with the evidence next to it.
 //
-// Price re-check, 28 Nov 2026 ~00:30 WIB: all 36 prices were re-read live.
+// Price re-check, 28 Nov 2026 ~00:25 WIB: all 36 prices were re-read live.
 // 35 were unchanged. The LEGO Mini Orchid was-price was corrected ($72 was
 // Amazon's inflated list price, not the real $29.99 LEGO list price), and
 // two fresh deals were added (AirPods Pro 3, Final Fantasy VII Remake
@@ -120,8 +120,8 @@ export const deals = [
     price: 149,
     was: 249,
     url: 'https://www.amazon.com/s?k=AirPods+Pro+3',
-    checked: '2026-11-27T17:30:00Z',
-    checkedLabel: '28 Nov 2026, 00:30 WIB',
+    checked: '2026-11-27T17:25:00Z',
+    checkedLabel: '28 Nov 2026, 00:25 WIB',
     source: 'Engadget, Black Friday deals on reviewed gadgets',
     verdict: 'Great price',
     verdictNote: "$100 off Apple's latest earbuds; the best price Engadget and MacRumors have tracked this Black Friday.",
@@ -302,8 +302,8 @@ export const deals = [
     price: 14.99,
     was: 39.99,
     url: 'https://www.amazon.com/s?k=Final+Fantasy+VII+Remake+Intergrade+PS5',
-    checked: '2026-11-27T17:30:00Z',
-    checkedLabel: '28 Nov 2026, 00:30 WIB',
+    checked: '2026-11-27T17:25:00Z',
+    checkedLabel: '28 Nov 2026, 00:25 WIB',
     source: '2ndShift, Black Friday gaming deals 2026',
     verdict: 'Great price',
     verdictNote: "63% off in 2ndShift's Black Friday-morning best-deals table.",
@@ -498,8 +498,8 @@ export const deals = [
     price: 23.99,
     was: 29.99,
     url: 'https://www.amazon.com/s?k=LEGO+Botanicals+Mini+Orchid+10343',
-    checked: '2026-11-27T17:30:00Z',
-    checkedLabel: '28 Nov 2026, 00:30 WIB',
+    checked: '2026-11-27T17:25:00Z',
+    checkedLabel: '28 Nov 2026, 00:25 WIB',
     source: 'JaysBrickBlog + BrickEconomy, Amazon Black Friday LEGO prices; LEGO list price at lego.com',
     verdict: 'Fair deal',
     verdictNote: '20% off the $29.99 LEGO list price. Amazon shows an inflated $72 reg. price — the real discount is 20%, not 64%.',
