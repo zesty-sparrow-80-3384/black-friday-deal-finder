@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Black Friday and Cyber Monday deals, each price read at the store and checked on 28 November 2026.">
+<title>Deal Check — Black Friday 2026</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="kicker">Black Friday &amp; Cyber Monday 2026</p>
+    <h1>Deal Check</h1>
+    <p class="lede">Every deal below was found and its price read at the store on 28&nbsp;November&nbsp;2026 — each card says when it was checked, where the price was read, and whether it is really a deal.</p>
+    <p class="meta" id="board-meta"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="Find deals">
+    <div class="search-row">
+      <label for="search">Search deals</label>
+      <input id="search" type="search" placeholder="Try “TV”, “Dyson”, “laptop”…" autocomplete="off">
+    </div>
+    <div class="filter-row">
+      <fieldset class="chips" id="category-chips">
+        <legend>Category</legend>
+      </fieldset>
+      <div class="selects">
+        <div class="select-field">
+          <label for="store-filter">Store</label>
+          <select id="store-filter"></select>
+        </div>
+        <div class="select-field">
+          <label for="discount-filter">Discount at least</label>
+          <select id="discount-filter">
+            <option value="0" selected>Any discount</option>
+            <option value="25">25% off or more</option>
+            <option value="40">40% off or more</option>
+            <option value="50">50% off or more</option>
+          </select>
+        </div>
+        <div class="select-field">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option value="discount" selected>Biggest discount</option>
+            <option value="price-asc">Lowest price</option>
+            <option value="price-desc">Highest price</option>
+            <option value="savings">Most dollars saved</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <p class="results-line" id="results-line" aria-live="polite"></p>
+  </section>
+
+  <section id="view" aria-label="Deals"></section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <h2>How these deals were checked</h2>
+    <p>Each price was read on 28 November 2026, either on the store's own page or in a deals source that names the store and the price. The “usual price” is the store's list price. The verdict on each card is the honest read: a lowest-ever price, a great price, a fair deal, or a routine sale — with the evidence next to it. Prices move fast on Black Friday; always confirm the price on the store page before you buy.</p>
+    <p class="fineprint">Deal Check is an independent roundup, not affiliated with any store. Store names and product names belong to their owners. All prices in US dollars.</p>
+  </div>
+</footer>
+</body>
+</html>
